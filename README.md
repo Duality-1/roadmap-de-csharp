@@ -8,7 +8,6 @@ Um conjunto de recursos gratuitos e pagos para aprender C#, desde os fundamentos
 | -------- | -------- | -------- | -------- |
 | [C# 101](https://learn.microsoft.com/pt-br/shows/csharp-101/) | Série de vídeos com conceitos fundamentais de C# para iniciantes | ✅ | 🇧🇷 |
 | [Curso de C# para Iniciantes](https://www.youtube.com/playlist?list=PLwftZeDnOzt3VMtat5BTJvP_7qgNtRDD8) | Curso de C# para iniciantes do Ray Carneiro | ✅ | 🇧🇷 |
-| [Fundamentos do C#](https://balta.io/cursos/fundamentos-csharp) | Fundamentos da linguagem C# com André Baltieri | ✅ | 🇧🇷 |
 | [Linguagem de Programação C# - Básico](https://www.ev.org.br/cursos/linguagem-de-programacao-c-basico) | Curso introdutório da Fundação Bradesco | ✅ | 🇧🇷 |
 | [Microsoft Learn](https://learn.microsoft.com/pt-br/training/dotnet/) | Trilhas de aprendizagem oficiais sobre C# e .NET | ✅ | 🇧🇷 |
 
